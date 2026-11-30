@@ -17,7 +17,7 @@
     "Brown": 20,
     "Dan": 30,
     "Pope": -60,
-    "Skip": 40,
+    "Skip": 0,
     "Tim": 20
   },
   "lastFridayAdded": "2026-11-27",
@@ -194,6 +194,12 @@
       "id": "mx30rxpid4lv9",
       "member": "Pope",
       "amount": 50,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "mx31tuaiqhsfv",
+      "member": "Skip",
+      "amount": 40,
       "date": "2026-11-30"
     }
   ],
