@@ -16,7 +16,7 @@
     "Ben M": 20,
     "Brown": 20,
     "Dan": 30,
-    "Pope": -10,
+    "Pope": -60,
     "Skip": 40,
     "Tim": 20
   },
@@ -188,6 +188,12 @@
       "id": "mx30rrv8skeb3",
       "member": "Ben F",
       "amount": 20,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "mx30rxpid4lv9",
+      "member": "Pope",
+      "amount": 50,
       "date": "2026-11-30"
     }
   ],
