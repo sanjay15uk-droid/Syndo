@@ -11,16 +11,16 @@
     "Tim"
   ],
   "owed": {
-    "Sanj": 10,
-    "Ben F": 20,
-    "Ben M": 0,
-    "Brown": 0,
-    "Dan": 10,
-    "Pope": -30,
-    "Skip": 20,
-    "Tim": 0
+    "Sanj": 30,
+    "Ben F": 40,
+    "Ben M": 20,
+    "Brown": 20,
+    "Dan": 30,
+    "Pope": -10,
+    "Skip": 40,
+    "Tim": 20
   },
-  "lastFridayAdded": "2026-11-13",
+  "lastFridayAdded": "2026-11-27",
   "payments": [
     {
       "id": "mtzhi8lbglh3l",
